@@ -1,0 +1,3 @@
+The program when runed will first show Alice's Private key and Public key then it will show Bob's Private key then his Public Key.
+the program will show a Shared Secret that both Alice and Bob see, It will then say if the Shared secret has been successfully established.
+it will show the Original Message, then the Encrypted Message then the Decrypted Message.
